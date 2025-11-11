@@ -1,0 +1,43 @@
+body
+{
+  background-color: antiquewhite;
+  font-family: Arial, Helvetica, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+.container
+{
+  border: 2px solid;
+  padding: 5px;
+  margin: 10px;
+  text-align: center;
+}
+
+.input
+{
+  padding: 5px;
+  margin: 5px;
+  border-radius: 5px;
+}
+
+.btn
+{
+   padding: 5px;
+  margin: 5px;
+  border-radius: 5px;
+}
+
+.result
+{
+  border: 2px solid;
+  padding: 5px;
+  margin: 5px;
+}
+
+.box1,.box2,.box3,.box4,.box5
+{
+  border: 2px solid;
+  margin: 5px;
+  padding: 5px;
+}
